@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28781690179",
+    "project_id": "lnf4202",
+    "storage_bucket": "lnf4202.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28781690179:android:1a48aa7f8475b61ac903f6",
+        "android_client_info": {
+          "package_name": "com.example.lnf"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0Xkj0O_Y77KoPHAXQagrzovth49GHQKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
